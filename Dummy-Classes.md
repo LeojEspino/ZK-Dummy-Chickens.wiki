@@ -1,0 +1,1 @@
+The main enemies you fight in the mod, Dummies have classes, Brawler, Marksman, Assassins, Burst, and Tanks. They go from 4 tiers, Basic, Advanced, Elite, and Master, becoming more powerful but less numerous and costlier.
